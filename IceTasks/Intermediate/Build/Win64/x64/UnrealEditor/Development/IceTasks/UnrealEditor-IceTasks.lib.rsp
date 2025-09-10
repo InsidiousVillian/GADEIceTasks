@@ -1,0 +1,13 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-IceTasks.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/jetta/OneDrive/Documentos/GitHub/GADEIceTasks/IceTasks/Intermediate/Build/Win64/x64/IceTasksEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Users/jetta/OneDrive/Documentos/GitHub/GADEIceTasks/IceTasks/Intermediate/Build/Win64/x64/UnrealEditor/Development/IceTasks/IceTasks.cpp.obj"
+"C:/Users/jetta/OneDrive/Documentos/GitHub/GADEIceTasks/IceTasks/Intermediate/Build/Win64/x64/UnrealEditor/Development/IceTasks/PerModuleInline.gen.cpp.obj"
+"C:/Users/jetta/OneDrive/Documentos/GitHub/GADEIceTasks/IceTasks/Intermediate/Build/Win64/x64/UnrealEditor/Development/IceTasks/Default.rc2.res"
+/OUT:"C:/Users/jetta/OneDrive/Documentos/GitHub/GADEIceTasks/IceTasks/Intermediate/Build/Win64/x64/UnrealEditor/Development/IceTasks/UnrealEditor-IceTasks.lib"

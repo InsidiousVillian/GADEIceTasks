@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\IceTasks.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\IceTasks.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\IceTasksEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\IceTasks">
+      <UniqueIdentifier>{235D3C9D-517A-3C90-B15E-19E5590CDDF9}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\IceTasks\IceTasks.Build.cs">
+      <Filter>Source\IceTasks</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\IceTasks\IceTasks.cpp">
+      <Filter>Source\IceTasks</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\IceTasks\IceTasks.h">
+      <Filter>Source\IceTasks</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

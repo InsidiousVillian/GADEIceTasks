@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "IceTasks",
+			"Path": "..\\Source\\IceTasks.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "IceTasksEditor",
+			"Path": "..\\Source\\IceTasksEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

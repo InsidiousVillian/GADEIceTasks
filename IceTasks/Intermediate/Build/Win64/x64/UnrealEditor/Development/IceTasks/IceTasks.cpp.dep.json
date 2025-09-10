@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\jetta\\onedrive\\documentos\\github\\gadeicetasks\\icetasks\\source\\icetasks\\icetasks.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\jetta\\onedrive\\documentos\\github\\gadeicetasks\\icetasks\\intermediate\\build\\win64\\x64\\icetaskseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\jetta\\onedrive\\documentos\\github\\gadeicetasks\\icetasks\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\icetasks\\definitions.icetasks.h",
+            "c:\\users\\jetta\\onedrive\\documentos\\github\\gadeicetasks\\icetasks\\source\\icetasks\\icetasks.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
